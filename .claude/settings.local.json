@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scraper.py edukhamer --delay 2)"
+    ]
+  }
+}

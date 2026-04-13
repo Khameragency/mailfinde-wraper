@@ -1,0 +1,10 @@
+.env
+*.session*.json
+logs/
+output/
+checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
